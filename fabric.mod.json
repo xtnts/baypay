@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "baypay",
+  "version": "1.0.0",
+  "name": "Bay Pay Effects",
+  "description": "Visual and sound effects when you get paid on Bay SMP. Client-side only.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.baypay.BayPayMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
